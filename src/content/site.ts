@@ -20,6 +20,7 @@ const resume: LinkItem = { kind: 'resume', label: 'resume', href: '/shahan-ayyub
 const github: LinkItem = { kind: 'social', label: 'github', href: 'https://github.com/shahanxd' };
 const linkedin: LinkItem = { kind: 'social', label: 'linkedin', href: 'https://linkedin.com/in/shahanxd' };
 const instagram: LinkItem = { kind: 'social', label: 'instagram', href: 'https://instagram.com/shahanxdxd' };
+const instagramSecond: LinkItem = { kind: 'social', label: 'instagram', href: 'https://instagram.com/shahappened' };
 // the handle youtube itself gives for the owner's channel (id UCyjEeSvqUYPtwiZmyd1q_Yw)
 const youtube: LinkItem = { kind: 'social', label: 'youtube', href: 'https://youtube.com/@shahanxd4734' };
 
@@ -451,7 +452,7 @@ export const site: SiteContent = {
       heading: 'work with me',
       mark: 'with me',
       line: 'tell me what you are making and when you need it.',
-      links: [email, instagram, youtube],
+      links: [email, instagram, instagramSecond, youtube],
     },
   },
 };
