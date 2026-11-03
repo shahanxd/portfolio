@@ -24,7 +24,7 @@ Milestones 1 through 4 are done. Milestones are listed in `docs/PLAN.md`.
 4. ✅ **Swapped design file names:** confirmed correct by owner; kept as-is.
 5. ✅ **Tech about text:** owner's own wording preserved exactly ("undergrad at that thing", capitalised "ML"). Smoke House is "a group project". Verified in browser.
 
-**Edits to preserve (never revert):** the owner's own tech about wording (see comment in `src/content/site.ts`); Smoke House is "a group project"; Instagram is `instagram.com/shahanxdxd`; the tech toolkit has "mern" in place of react and django; the project is named "project sparrow"; the Amazon ML Challenge line says "ranked around 1.4k among 30k teams"; links that leave the site open in a new tab (`src/components/outbound.ts`, used by PixelButton, PixelLink and the contact cards; in-page links, the split switch and mailto stay in the same tab).
+**Edits to preserve (never revert):** the owner's own tech about wording (see comment in `src/content/site.ts`); Smoke House is "a group project"; Instagram is `instagram.com/shahanxdxd`, with a second account at `instagram.com/shahappened`; the tech toolkit has "mern" in place of react and django; the project is named "project sparrow"; the Amazon ML Challenge line says "ranked around 1.4k among 30k teams"; links that leave the site open in a new tab (`src/components/outbound.ts`, used by PixelButton, PixelLink and the contact cards; in-page links, the split switch and mailto stay in the same tab).
 
 ## Left off at (2 October 2026, about 2 am IST)
 
