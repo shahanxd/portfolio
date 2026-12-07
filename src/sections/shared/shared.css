@@ -49,7 +49,7 @@
 }
 
 /* --- Toolkit -------------------------------------------------------------------
- * What the owner works with, as one row. The same on both sides. */
+ * What i work with, as one row. The same on both sides. */
 .toolkit {
   display: flex;
   flex-wrap: wrap;
@@ -78,7 +78,7 @@
 }
 
 /* --- Contact -------------------------------------------------------------------
- * The ways to reach the owner, each a card that is one big link. */
+ * The ways to reach me, each a card that is one big link. */
 .contact-line {
   max-width: 34ch;
   color: var(--ink-2);
@@ -212,7 +212,7 @@ html[data-motion='on'] .contact-where::after {
   transition: clip-path 360ms steps(9, end);
 }
 
-/* A way to reach the owner that is still to come: a quieter card, plainly a stand-in. */
+/* A way to reach me that is still to come: a quieter card, plainly a stand-in. */
 .contact-soon {
   display: grid;
   align-content: end;

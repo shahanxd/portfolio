@@ -20,7 +20,7 @@ interface ContactProps {
 
 /**
  * The contact section's body, for both splits: one line, then each way to
- * reach the owner as a large card that is a single link (the email card
+ * reach me as a large card that is a single link (the email card
  * shows the address itself). What is not linked yet gets a quieter card of
  * its own that says so. The list is told how many cards it holds, so a row
  * never ends with one card left over.

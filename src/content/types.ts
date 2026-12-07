@@ -1,13 +1,13 @@
 import type { sectionArt } from './sectionArt';
 
 /**
- * The placeholder policy. Anything the owner has not supplied or approved yet
+ * The placeholder policy. Anything i have not supplied or approved yet
  * still ships, as a stand-in that belongs to the page and says plainly what
  * will go there. A stand-in never poses as a fact: no invented names,
  * clients, awards or numbers. Two marks keep them findable:
  *
- *  - wording that is not the owner's is wrapped in draft();
- *  - facts and pieces carry `confirmed: false` until the owner confirms or
+ *  - wording that is not mine is wrapped in draft();
+ *  - facts and pieces carry `confirmed: false` until i confirm or
  *    supplies them.
  *
  * Both render the same in production. In development they are outlined when
@@ -58,7 +58,7 @@ export interface Project {
   /** plain: serious subject; no playful motion or jokes around it. */
   tone?: 'plain';
   line: Copy;
-  /** What was hard, and what the owner built. */
+  /** What was hard, and what i built. */
   body: Copy;
   results: Result[];
   stack: string[];
@@ -112,14 +112,14 @@ export interface ShowcaseItem {
   /** A recognition the piece won, said on its card: "winner, canva on campus 2026". */
   award?: string;
   tone?: 'plain';
-  /** False until the owner supplies the real piece; until then the title says what will go here. */
+  /** False until i supply the real piece; until then the title says what will go here. */
   confirmed: boolean;
 }
 
 /** A client's words, as the client wrote them. A stand-in says what will sit there and names nobody. */
 export interface Testimonial {
   quote: Copy;
-  /** Who said it, as far as the owner wants it said. */
+  /** Who said it, as far as i want it said. */
   name: Copy;
   href?: string;
   confirmed: boolean;

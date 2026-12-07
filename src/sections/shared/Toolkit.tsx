@@ -1,7 +1,7 @@
 import type { Tool } from '../../content/types';
 
 /**
- * What the owner works with, as one row: a label in the pixel face, then the
+ * What i work with, as one row: a label in the pixel face, then the
  * tools in the mono face, parted by a page pixel. A tool may carry a word
  * about itself ("main camera"), set after it in the label face. The same on
  * both sides; only the colours change with the split.

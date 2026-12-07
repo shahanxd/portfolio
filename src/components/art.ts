@@ -63,7 +63,7 @@ export function thumbArt(name: ThumbName, staging: SplitId): PictureArt {
   return { src: artUrl(garden.src), w: garden.w, h: garden.h, focus: views[name] };
 }
 
-/** The garden without its owner, for the scene band, and where its living details go. */
+/** The garden without me in it, for the scene band, and where its living details go. */
 export function bandArt(staging: SplitId): BandArt {
   return sectionArt[staging].band;
 }

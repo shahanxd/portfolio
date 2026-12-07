@@ -2,9 +2,9 @@ import media from './showcaseMedia.json';
 import { draft, type LinkItem, type Picture, type ShowcaseItem, type SiteContent } from './types';
 
 /**
- * Everything the site says lives here. Facts come from the owner: the public
- * READMEs, the resume (public/shahan-ayyubi-resume.pdf) and what the owner
- * has said. Two things mark what the owner still has to write or supply
+ * Everything the site says lives here. Facts come from me: the public
+ * READMEs, the resume (public/shahan-ayyubi-resume.pdf) and what i
+ * have said. Two things mark what i still have to write or supply
  * (search for them): wording wrapped in draft() is a stand-in, and
  * `confirmed: false` is a fact or piece not confirmed or supplied yet. Both
  * ship, so stand-ins are written as stand-ins: they say what will go there,
@@ -21,7 +21,7 @@ const github: LinkItem = { kind: 'social', label: 'github', href: 'https://githu
 const linkedin: LinkItem = { kind: 'social', label: 'linkedin', href: 'https://linkedin.com/in/shahanxd' };
 const instagram: LinkItem = { kind: 'social', label: 'instagram', href: 'https://instagram.com/shahanxdxd' };
 const instagramSecond: LinkItem = { kind: 'social', label: 'instagram', href: 'https://instagram.com/shahappened' };
-// the handle youtube itself gives for the owner's channel (id UCyjEeSvqUYPtwiZmyd1q_Yw)
+// the handle youtube itself gives for my channel (id UCyjEeSvqUYPtwiZmyd1q_Yw)
 const youtube: LinkItem = { kind: 'social', label: 'youtube', href: 'https://youtube.com/@shahanxd4734' };
 
 const repo = (name: string): LinkItem => ({
@@ -57,7 +57,7 @@ function design(id: keyof typeof media.designs, title: string, line: string, wha
   return { id, kind: 'design', title, role: line, award, pages: pages.map((page, i) => ({ ...page, alt: alt(i) })), confirmed: true };
 }
 
-/** A photograph, under the owner's own title for it. */
+/** A photograph, under my own title for it. */
 function photo(id: keyof typeof media.photos, title: string, alt: string): ShowcaseItem {
   const { thumb, full } = media.photos[id];
   return { id, kind: 'photo', title, image: { ...thumb, alt }, full: { ...full, alt }, confirmed: true };
@@ -203,7 +203,7 @@ export const site: SiteContent = {
       size: 'grid',
       tone: 'plain',
       line: 'a tool to help ngos track displaced people in a crisis.',
-      // still a stand-in: the owner has not said what it does today
+      // still a stand-in: haven't written what it does today yet
       body: draft('what it does today, and who it is for, will be written here.'),
       results: [],
       stack: ['javascript'],
@@ -227,7 +227,7 @@ export const site: SiteContent = {
       heading: 'hi, i am shahan',
       mark: 'shahan',
       paragraphs: [
-        // the owner's own wording, kept exactly as written
+        // my own wording, keep it exactly as written
         'i study computer engineering, undergrad at that thing, and i have been building since cs50x in my first year. these days it is mostly machine learning systems: compilers, inference, and the tooling around them.',
         "right now i'm into ML research, or rather its intersection with irl applications. (i help make transformers cheaper to run)",
         'i care about measuring things properly and saying plainly what worked and what did not.',
@@ -264,7 +264,7 @@ export const site: SiteContent = {
     proof: {
       heading: 'along the way',
       mark: 'the way',
-      // In the owner's order: the newest and largest first. Every line here is confirmed, so every lamp is lit; a year is given where it is known.
+      // In my order: the newest and largest first. Every line here is confirmed, so every lamp is lit; a year is given where it is known.
       achievements: [
         {
           title: 'amazon ml challenge 2026: scored 97.56, ranked around 1.4k among 30k teams',
@@ -400,7 +400,7 @@ export const site: SiteContent = {
     },
     band: {
       line: 'made at golden hour, mostly.',
-      // the owner's own counts, given in october 2026; "now" is what the panel says under them
+      // my own counts, as of october 2026; "now" is what the panel says under them
       numbers: [
         { value: '350+', label: 'videos produced', confirmed: true, asOf: 'now' },
         { value: '20+', label: 'clients served', confirmed: true, asOf: 'now' },
@@ -413,7 +413,7 @@ export const site: SiteContent = {
       heading: 'what a client said',
       mark: 'said',
       note: 'four reviews from one returning client, five stars each time.',
-      // The client's own words, exactly as written. The owner asked for no name and no dates.
+      // The client's own words, exactly as written. No name and no dates, on purpose.
       testimonials: [
         {
           quote:
@@ -438,7 +438,7 @@ export const site: SiteContent = {
           confirmed: true,
         },
       ],
-      // the owner's own account of these, october 2026
+      // my own account of these, october 2026
       honours: [
         { title: 'canva on campus design competition: winner', detail: 'smoke house, a group project', year: '2026' },
         { title: 'nothing phone (3a) community edition: global finalist', detail: 'my design draft for the phone' },

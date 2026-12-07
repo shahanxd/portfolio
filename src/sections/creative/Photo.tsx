@@ -7,7 +7,7 @@ import { Lightbox, type Opened, type Slide } from './Lightbox';
 
 /**
  * The photographs: a row of square prints in matching frames, each under the
- * owner's own title for it. Pressed, one opens larger, and the arrows go on
+ * my own title for it. Pressed, one opens larger, and the arrows go on
  * to the others. Only the frames are pixel art: the photographs themselves
  * are shown smooth.
  */

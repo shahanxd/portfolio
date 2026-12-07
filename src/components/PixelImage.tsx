@@ -46,7 +46,7 @@ const THUMB_ALT: Record<ThumbName, string> = {
 
 /**
  * A view of the garden, in the staging of the split being shown, that stands
- * in for a picture the owner has not supplied yet. The alt text says so.
+ * in for a picture i have not added yet. The alt text says so.
  */
 export function Thumb({ name, className }: { name: ThumbName; className?: string }) {
   const { split } = useSplit();

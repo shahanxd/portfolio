@@ -199,7 +199,7 @@ function Card({ project, index, count, order, row }: CardProps) {
   );
 }
 
-/** The owner at work, leaning on the bolster at the edge of the carpet: company for the heading. */
+/** Me at work, leaning on the bolster at the edge of the carpet: company for the heading. */
 function AtWork() {
   return (
     <span className="tech-at-work">

@@ -1,4 +1,4 @@
-"""Turns the owner's originals in "creative showcase/" into web-ready files.
+"""Turns my originals in "creative showcase/" into web-ready files.
 
     python scripts/build-showcase.py [--ffmpeg PATH] [--ffmpeg-frames PATH] [--skip-video]
 

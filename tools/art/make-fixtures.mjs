@@ -151,7 +151,7 @@ function tight(sprite) {
 /**
  * A seated figure about 50x48, drawn from shapes because a map that size is
  * unreadable. It is a stand-in with the things real character art has: an
- * outline, shading, a dithered patch, one-pixel details. It is not the owner.
+ * outline, shading, a dithered patch, one-pixel details. It is not me.
  */
 function drawFigure(palette) {
   const s = newSprite(52, 50);

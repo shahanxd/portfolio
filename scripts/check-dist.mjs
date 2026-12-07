@@ -10,7 +10,7 @@ const dist = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', 'd
 // Every page has the same four sections (so a split switch keeps its place) and the band between them.
 const everyPage = ['<h1', 'id="about"', 'id="work"', 'id="proof"', 'id="contact"', 'class="band"', 'sumud'];
 
-// The owner's real content, one telling line of it per page, so a page built from stale content fails.
+// My real content, one telling line of it per page, so a page built from stale content fails.
 const expectations = {
   'index.html': { split: 'creative', has: ['videographer', 'showreel', 'a returning client', 'global finalist'], lacks: ['metagross'] },
   'creative.html': { split: 'creative', has: ['videographer', 'showreel', 'a returning client', 'global finalist'], lacks: ['metagross'] },

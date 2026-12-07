@@ -56,10 +56,10 @@ function Stop({ achievement, index }: { achievement: Achievement; index: number 
 }
 
 /**
- * Achievements, on the tech side: lamps along a path, in the owner's order.
+ * Achievements, on the tech side: lamps along a path, in my order.
  * A confirmed line has its lamp lit, and says when it happened where that is
  * known. One still to come (unconfirmed, no year) keeps a dark lamp and says
- * "not yet"; one the owner has yet to confirm keeps a dark lamp too and says
+ * "not yet"; one i have yet to confirm keeps a dark lamp too and says
  * so, so neither can pass for a result. Beside the path, and keeping pace
  * with it, where it leads: the garden wall and the city beyond, seen through
  * one of the pavilion's arches.

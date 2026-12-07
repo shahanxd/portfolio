@@ -1,4 +1,6 @@
-# Plan: pixel-garden profile site, two splits
+# the original plan
+
+the plan the site was built from, kept for reference. some of it changed along the way (see the README), most of it didn't.
 
 ## Context
 

@@ -4,7 +4,7 @@
 //   node scripts/build-section-art.mjs        (npm run art:sections)
 //
 // Output, all deterministic:
-//   public/art/sections/<staging>/band.png      the garden without its owner, for the scene band
+//   public/art/sections/<staging>/band.png      the garden without me in it, for the scene band
 //   public/art/sections/<staging>/<sprite>.png  the cast as horizontal sprite strips
 //   public/art/sections/<staging>/garden.png    the whole garden without its owner: stand-in pictures are views of it
 //   public/art/sections/tiles/*.png             masks and patterns (ragged edges, seam, jali, kilim, arch, grain, flower bed)
@@ -451,7 +451,7 @@ function cypress(plate) {
 
 // --- stand-in pictures -------------------------------------------------------
 // Pictures not supplied yet are views of the garden: one image of the whole
-// scene without its owner, and for each name the point of it a frame looks at
+// scene without me in it, and for each name the point of it a frame looks at
 // (art pixels). A frame shows as much around that point as it has room for, at
 // the page's own pixel size, so no stand-in is ever enlarged more than another.
 // Both stagings have every name, so content can ask for one without knowing the split.
@@ -485,7 +485,7 @@ const VIEWS = {
 
 // --- the band -----------------------------------------------------------------
 // The garden by itself: the plate with the small things on the carpet, without
-// the owner, and without the tree, whose bough would only poke into the wide
+// me, and without the tree, whose bough would only poke into the wide
 // crop as loose blossom. Kites and fireflies are drawn live on top. Positions
 // of the living details are art pixels.
 

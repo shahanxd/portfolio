@@ -73,7 +73,7 @@ function Ground() {
 }
 
 /**
- * About, on the tech side: who the owner is in a few short paragraphs, the
+ * About, on the tech side: who i am in a few short paragraphs, the
  * resume as a button under them, and the toolkit as one row, with the lit
  * lantern for company and the rover on the ground below.
  */
